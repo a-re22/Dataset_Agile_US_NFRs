@@ -1,1 +1,2 @@
-# Dataset_Agile_US_NFRs
+# Dataset of software requirements specifications in the form of textual agile user stories.
+Excel file
